@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09080f">
+  <meta name="description" content="VEXORA Digital Studio creates modern websites and digital experiences for ambitious businesses.">
+  <title>VEXORA | Digital Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow"></div>
+
+  <header class="header" id="header">
+    <a href="#home" class="brand">
+      <svg class="brand-icon" viewBox="0 0 60 60" aria-hidden="true">
+        <defs>
+          <linearGradient id="vGradient" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#f0dfff"/>
+            <stop offset="48%" stop-color="#a855f7"/>
+            <stop offset="100%" stop-color="#5b21b6"/>
+          </linearGradient>
+        </defs>
+        <path d="M5 9 L19 9 L34 39 L49 9 L59 9 L39 51 L29 51 Z" fill="url(#vGradient)"/>
+        <path d="M33 9 L57 9 L43 23 L26 32 Z" fill="#8b35ff"/>
+      </svg>
+      <span>VEXORA<span class="brand-dot">.</span></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#work" class="nav-link">Our Work</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-cta">Let's Talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-orb orb-one"></div>
+      <div class="hero-orb orb-two"></div>
+
+      <div class="hero-content reveal">
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          CREATIVE DIGITAL STUDIO
+        </div>
+
+        <h1>
+          We Build<br>
+          <span class="gradient-text">Digital</span> Experiences<br>
+          That Matter<span class="purple-dot">.</span>
+        </h1>
+
+        <p class="hero-description">
+          We turn ideas into modern digital experiences.
+          Beautiful websites, thoughtful design, and solutions
+          built to help your business grow.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#work" class="button button-primary">Explore Our Work <span>↗</span></a>
+          <a href="#contact" class="button button-secondary">Start a Project</a>
+        </div>
+
+        <div class="hero-note">
+          <span class="note-line"></span>
+          DESIGNING THE DIGITAL FUTURE
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="visual-glow"></div>
+        <div class="visual-ring ring-one"></div>
+        <div class="visual-ring ring-two"></div>
+
+        <div class="visual-logo">
+          <svg viewBox="0 0 300 300" role="img" aria-label="VEXORA V symbol">
+            <defs>
+              <linearGradient id="mainV" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f3e8ff"/>
+                <stop offset="35%" stop-color="#c084fc"/>
+                <stop offset="72%" stop-color="#7c3aed"/>
+                <stop offset="100%" stop-color="#3b0764"/>
+              </linearGradient>
+              <filter id="logoGlow">
+                <feGaussianBlur stdDeviation="8" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <path d="M24 48 H91 L157 188 L224 48 H278 L177 252 H137 Z"
+                  fill="url(#mainV)" filter="url(#logoGlow)"/>
+            <path d="M153 48 H278 L218 106 L117 156 Z" fill="#7c3aed"/>
+          </svg>
+        </div>
+
+        <div class="floating-card card-top">
+          <span class="card-icon">✳</span>
+          <div>
+            <strong>Creative Design</strong>
+            <small>Made with purpose</small>
+          </div>
+        </div>
+
+        <div class="floating-card card-bottom">
+          <span class="card-icon">⌘</span>
+          <div>
+            <strong>Digital Development</strong>
+            <small>Built for the future</small>
+          </div>
+        </div>
+
+        <div class="visual-caption">VEXORA / EST. 2026</div>
+      </div>
+
+      <a href="#services" class="scroll-indicator">
+        <span></span> SCROLL TO EXPLORE
+      </a>
+    </section>
+
+    <section class="intro section-padding">
+      <div class="intro-label reveal">01 / OUR APPROACH</div>
+      <div class="intro-content reveal">
+        <h2>
+          Your vision deserves<br>
+          <span class="muted-text">more than ordinary.</span>
+        </h2>
+        <p>
+          At VEXORA, we combine creativity and technology to build
+          digital experiences that look exceptional, work smoothly,
+          and make your brand stand out.
+        </p>
+      </div>
+    </section>
+
+    <section class="services section-padding" id="services">
+      <div class="section-heading reveal">
+        <div>
+          <div class="intro-label">02 / WHAT WE DO</div>
+          <h2>Our <span class="gradient-text">Services</span></h2>
+        </div>
+        <p>Smart digital solutions designed around your business goals.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-number">01</div>
+          <div class="service-icon">◈</div>
+          <h3>Website Design</h3>
+          <p>Modern, elegant, and user-friendly websites that make a powerful first impression.</p>
+          <span class="service-arrow">↗</span>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-number">02</div>
+          <div class="service-icon">⌘</div>
+          <h3>Web Development</h3>
+          <p>Responsive and functional websites built to work beautifully across devices.</p>
+          <span class="service-arrow">↗</span>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-number">03</div>
+          <div class="service-icon">✳</div>
+          <h3>Landing Pages</h3>
+          <p>Focused landing pages that present your offer clearly and encourage action.</p>
+          <span class="service-arrow">↗</span>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-number">04</div>
+          <div class="service-icon">▧</div>
+          <h3>Digital Experiences</h3>
+          <p>Interactive menus, product showcases, and digital solutions for growing brands.</p>
+          <span class="service-arrow">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="work section-padding" id="work">
+      <div class="section-heading reveal">
+        <div>
+          <div class="intro-label">03 / SELECTED PROJECTS</div>
+          <h2>Our Recent <span class="gradient-text">Work</span></h2>
+        </div>
+        <p>A look at some of the digital experiences we've created.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card project-large reveal">
+          <a class="project-image cafe-image"
+             href="https://green-unit-85b3.louszak5.workers.dev/#menu"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="Visit CAFE NOVA website">
+            <img src="images/cafe-nova.png" alt="CAFE NOVA website preview" loading="lazy">
+            <span class="project-open">View Project ↗</span>
+          </a>
+
+          <div class="project-info">
+            <div>
+              <span class="project-category">RESTAURANT / DIGITAL MENU</span>
+              <h3>CAFE NOVA</h3>
+            </div>
+            <span class="project-index">01</span>
+          </div>
+
+          <p>
+            A modern cafe website featuring an interactive menu,
+            product showcases, and a smooth browsing experience.
+          </p>
+
+          <a href="https://green-unit-85b3.louszak5.workers.dev/#menu"
+             class="button button-primary" target="_blank" rel="noopener noreferrer">
+            View Live Website <span>↗</span>
+          </a>
+        </article>
+
+        <article class="project-card reveal">
+          <a class="project-image home-image"
+             href="https://modern-home.louszak5.workers.dev/"
+             target="_blank" rel="noopener noreferrer"
+             aria-label="Visit MODERN HOME website">
+            <img src="images/modern-home.png" alt="MODERN HOME website preview" loading="lazy">
+            <span class="project-open">View Project ↗</span>
+          </a>
+
+          <div class="project-info">
+            <div>
+              <span class="project-category">HOME DECOR / BRAND WEBSITE</span>
+              <h3>MODERN HOME</h3>
+            </div>
+            <span class="project-index">02</span>
+          </div>
+
+          <p>
+            An elegant product showcase for a handmade home decor brand,
+            designed to highlight its unique products.
+          </p>
+
+          <a href="https://modern-home.louszak5.workers.dev/"
+             class="button button-primary" target="_blank" rel="noopener noreferrer">
+            View Live Website <span>↗</span>
+          </a>
+        </article>
+      </div>
+
+      <div class="work-note reveal">
+        <span>✳</span> More creative projects coming soon.
+      </div>
+    </section>
+
+    <section class="about section-padding" id="about">
+      <div class="about-visual reveal">
+        <div class="about-frame">
+          <div class="about-v">V</div>
+          <div class="about-frame-caption">THINK / CREATE / BUILD</div>
+        </div>
+      </div>
+
+      <div class="about-content reveal">
+        <div class="intro-label">04 / WHO WE ARE</div>
+        <h2>Small details.<br><span class="gradient-text">Big experiences.</span></h2>
+        <p>
+          VEXORA is an independent digital studio focused on creating
+          modern websites and digital experiences for businesses and
+          growing brands.
+        </p>
+        <p>
+          We believe great digital work should bring together
+          thoughtful design, smooth functionality, and a clear purpose.
+        </p>
+        <a href="#contact" class="text-link">Have a project in mind? Let's talk <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="contact section-padding" id="contact">
+      <div class="contact-glow"></div>
+
+      <div class="contact-content reveal">
+        <div class="intro-label">05 / START SOMETHING GREAT</div>
+        <h2>Have an idea?<br><span class="gradient-text">Let's make it real.</span></h2>
+        <p>Tell us about your project. We'd love to hear what you're building.</p>
+
+        <a href="https://wa.me/201157165055"
+           class="button button-primary contact-button"
+           target="_blank" rel="noopener noreferrer">
+          Let's Talk on WhatsApp <span>↗</span>
+        </a>
+
+        <div class="contact-email">
+          Or email us at
+          <a href="mailto:digitalvexora5@gmail.com">digitalvexora5@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="brand footer-brand">
+      <span class="footer-v">V</span>
+      <span>VEXORA<span class="brand-dot">.</span></span>
+    </a>
+
+    <p>Build Your Vision. Make It Digital.</p>
+
+    <span class="copyright">
+      © <span id="year"></span> VEXORA Digital Studio. All rights reserved.
+    </span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
